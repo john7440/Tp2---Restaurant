@@ -1,27 +1,17 @@
-# 🍽️ Système de Commande de Menus
+# Tp2 : commande de menus
 
-Cette application **console en Java** permet aux utilisateurs de **passer des commandes** de repas en sélectionnant **différentes options pour chaque partie du menu** : entrée, plat principal, accompagnement, boisson et dessert. 
-Elle prend en charge plusieurs commandes et affiche un récapitulatif à la fin.
+Petit programme Java en console pour composer plusieurs menus. Pour chacun, choisissez une entrée, un plat, un accompagnement, une boisson et un dessert.
 
-### 📦 Structure du Package
-fr.ex.resto
-- **MainMenu.java** : Classe principale qui exécute le programme et gère l'interaction utilisateur.
-- **Menus.java** : Classe utilitaire pour afficher les options et récupérer les choix.
+## Lancer le programme
 
-### 🚀 Fonctionnement
-1. L'utilisateur indique combien de menus il souhaite commander.
-2. Pour chaque menu, le programme demande à l'utilisateur de choisir:
-   - Une entrée
-   - Un plat principal
-   - Un accompagnement
-   - Une boisson
-   - Un dessert
-  3. Chaque sélection est enregistrée et affichée dans un récapitulatif des commandes.
+Avec un JDK, depuis la racine du dépôt :
 
-### 📁 Exécution
-- Prérequis: Java 8 ou supérieur.
-- Compilation et éxécution:
+```bash
+javac -encoding UTF-8 -d out src/fr/ex/resto/Menus.java src/fr/ex/resto/MainMenu.java
+java -cp out fr.ex.resto.MainMenu
+```
 
-        javac fr/ex/resto/Menus.java
-        javac fr/ex/resto/MainMenu.java
-        java fr.ex.resto.MainMenu
+Aucune dépendance externe ni base de données. Le programme affiche le récapitulatif, puis l’écrit dans `order.txt` dans le répertoire de travail.
+
+- [`MainMenu.java`](src/fr/ex/resto/MainMenu.java) pilote la saisie et la sauvegarde.
+- [`Menus.java`](src/fr/ex/resto/Menus.java) contient les choix proposés pour chaque partie du repas.
